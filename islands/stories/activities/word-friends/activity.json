@@ -1,0 +1,20 @@
+{
+  "id": "word-friends",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "competencyIds": [
+    "english.skill.k-voc",
+    "english.skill.g1-voc",
+    "english.skill.g2-voc"
+  ],
+  "tiers": [
+    "P",
+    1,
+    2
+  ],
+  "icon": "↔️",
+  "defaults": {
+    "questionCount": 6
+  }
+}

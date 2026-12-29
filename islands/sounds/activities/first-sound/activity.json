@@ -1,0 +1,20 @@
+{
+  "id": "first-sound",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "scene",
+  "competencyIds": [
+    "english.skill.k-pho",
+    "english.skill.g1-pho",
+    "english.skill.g2-pho"
+  ],
+  "tiers": [
+    "P",
+    1,
+    2
+  ],
+  "icon": "👂",
+  "defaults": {
+    "questionCount": 6
+  }
+}

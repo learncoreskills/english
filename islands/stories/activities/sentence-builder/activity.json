@@ -1,0 +1,18 @@
+{
+  "id": "sentence-builder",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "scene",
+  "competencyIds": [
+    "english.skill.g1-gra",
+    "english.skill.g2-gra"
+  ],
+  "tiers": [
+    1,
+    2
+  ],
+  "icon": "🧱",
+  "defaults": {
+    "questionCount": 6
+  }
+}

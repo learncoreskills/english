@@ -1,0 +1,18 @@
+{
+  "id": "syllable-count",
+  "version": "1.0.0",
+  "interfaceVersion": 1,
+  "format": "choice",
+  "competencyIds": [
+    "english.skill.k-syl",
+    "english.skill.g1-syl"
+  ],
+  "tiers": [
+    "P",
+    1
+  ],
+  "icon": "👏",
+  "defaults": {
+    "questionCount": 6
+  }
+}
